@@ -253,10 +253,468 @@ const List<List<String>> spanishDailyWords = [
   ['idioma', 'language (foreign)'], ['diccionario', 'dictionary'],
 ];
 
+const List<WordCard> turkishCurated = [
+  WordCard('Greetings', 'Merhaba', 'Hello', 'mehr-hah-BAH'),
+  WordCard('Greetings', 'Günaydın', 'Good morning', 'goon-AY-dun'),
+  WordCard('Greetings', 'İyi geceler', 'Good night', 'ee-YEE geh-jeh-LEHR'),
+  WordCard('Greetings', 'Teşekkür ederim', 'Thank you', 'teh-shehk-KOOR eh-deh-REEM'),
+  WordCard('Greetings', 'Lütfen', 'Please', 'LOOT-fehn'),
+  WordCard('Greetings', 'Hoşça kal', 'Goodbye', 'HOSH-cha kahl'),
+  WordCard('Vocabulary', 'Su', 'Water', 'soo'),
+  WordCard('Vocabulary', 'Ev', 'House', 'ehv'),
+  WordCard('Vocabulary', 'Kitap', 'Book', 'kee-TAHP'),
+  WordCard('Vocabulary', 'Köpek', 'Dog', 'KUH-pehk'),
+  WordCard('Vocabulary', 'Kedi', 'Cat', 'keh-DEE'),
+  WordCard('Vocabulary', 'Yemek', 'Food', 'yeh-MEHK'),
+  WordCard('Phrases', 'Nasılsın?', 'How are you?', 'NAH-sul-sun'),
+  WordCard('Phrases', 'İyiyim, teşekkürler', "I'm fine, thank you", 'ee-YEE-yim teh-shehk-koor-LEHR'),
+  WordCard('Phrases', 'Tuvalet nerede?', 'Where is the bathroom?', 'too-vah-LEHT NEH-reh-deh'),
+  WordCard('Phrases', 'Anlamıyorum', "I don't understand", 'ahn-LAH-muh-yoh-room'),
+  WordCard('Phrases', 'Bu ne kadar?', 'How much is this?', 'boo NEH kah-DAHR'),
+  WordCard('Phrases', 'Benim adım...', 'My name is...', 'beh-NEEM ah-DUM'),
+  WordCard('Grammar', 'Ben ...im', 'I am', 'behn ...eem'),
+  WordCard('Grammar', 'Sen ...sin', 'You are', 'sehn ...seen'),
+  WordCard('Grammar', 'O ...', 'He / She is', 'oh'),
+  WordCard('Grammar', 'Biz ...iz', 'We are', 'beez ...eez'),
+  WordCard('Grammar', 'Benim var', 'I have', 'beh-NEEM vahr'),
+  WordCard('Grammar', 'İstiyorum', 'I want', 'ees-TEE-yoh-room'),
+];
+
+// 1000+ most common Turkish words for daily use.
+// Each entry is [Turkish word, English translation].
+// Pronunciation is spoken by the Listen button.
+const List<List<String>> turkishDailyWords = [
+  // Numbers
+  ['bir', 'one'], ['iki', 'two'], ['üç', 'three'], ['dört', 'four'],
+  ['beş', 'five'], ['altı', 'six'], ['yedi', 'seven'], ['sekiz', 'eight'],
+  ['dokuz', 'nine'], ['on', 'ten'], ['on bir', 'eleven'], ['on iki', 'twelve'],
+  ['on üç', 'thirteen'], ['on dört', 'fourteen'], ['on beş', 'fifteen'],
+  ['on altı', 'sixteen'], ['on yedi', 'seventeen'], ['on sekiz', 'eighteen'],
+  ['on dokuz', 'nineteen'], ['yirmi', 'twenty'], ['otuz', 'thirty'],
+  ['kırk', 'forty'], ['elli', 'fifty'], ['altmış', 'sixty'],
+  ['yetmiş', 'seventy'], ['seksen', 'eighty'], ['doksan', 'ninety'],
+  ['yüz', 'hundred'], ['bin', 'thousand'], ['birinci', 'first'],
+  ['ikinci', 'second'], ['üçüncü', 'third'],
+  // Time, days and months
+  ['bugün', 'today'], ['yarın', 'tomorrow'], ['dün', 'yesterday'],
+  ['şimdi', 'now'], ['sonra', 'later / after'], ['önce', 'before'],
+  ['her zaman', 'always'], ['asla', 'never'], ['pazartesi', 'Monday'],
+  ['salı', 'Tuesday'], ['çarşamba', 'Wednesday'], ['perşembe', 'Thursday'],
+  ['cuma', 'Friday'], ['cumartesi', 'Saturday'], ['pazar', 'Sunday'],
+  ['hafta', 'week'], ['ay', 'month / moon'], ['yıl', 'year'], ['gün', 'day'],
+  ['gece', 'night'], ['sabah', 'morning'], ['akşam', 'evening'],
+  ['saat', 'hour / clock'], ['dakika', 'minute'], ['saniye', 'second'],
+  ['ocak', 'January'], ['şubat', 'February'], ['mart', 'March'],
+  ['nisan', 'April'], ['mayıs', 'May'], ['haziran', 'June'],
+  ['temmuz', 'July'], ['ağustos', 'August'], ['eylül', 'September'],
+  ['ekim', 'October'], ['kasım', 'November'], ['aralık', 'December'],
+  ['erken', 'early'], ['geç', 'late'],
+  // Family and people
+  ['aile', 'family'], ['baba', 'father'], ['anne', 'mother'],
+  ['oğul', 'son'], ['kız', 'daughter / girl'], ['erkek kardeş', 'brother'],
+  ['kız kardeş', 'sister'], ['dede', 'grandfather'], ['nine', 'grandmother'],
+  ['bebek', 'baby'], ['çocuk', 'child'], ['erkek', 'man / boy'],
+  ['kadın', 'woman'], ['arkadaş', 'friend'], ['koca', 'husband'],
+  ['karı', 'wife'], ['kişi', 'person'], ['insanlar', 'people'],
+  ['bey', 'sir / Mr.'], ['hanım', 'madam / Mrs.'], ['isim', 'name'],
+  ['komşu', 'neighbor'], ['misafir', 'guest'], ['öğretmen', 'teacher'],
+  ['öğrenci', 'student'], ['doktor', 'doctor'], ['polis', 'police'],
+  ['şoför', 'driver'], ['aşçı', 'cook / chef'], ['garson', 'waiter'],
+  ['müdür', 'manager / director'], ['patron', 'boss'],
+  // Body
+  ['vücut', 'body'], ['baş', 'head'], ['göz', 'eye'],
+  ['kulak', 'ear'], ['burun', 'nose'], ['ağız', 'mouth'], ['diş', 'tooth'],
+  ['saç', 'hair'], ['el', 'hand'], ['kol', 'arm'], ['bacak', 'leg'],
+  ['ayak', 'foot'], ['parmak', 'finger'], ['kalp', 'heart'],
+  ['sırt', 'back'], ['mide', 'stomach'], ['boyun', 'neck'],
+  ['omuz', 'shoulder'], ['diz', 'knee'], ['dil', 'tongue / language'],
+  ['dudak', 'lip'], ['çene', 'chin'], ['alın', 'forehead'],
+  ['yanak', 'cheek'], ['kaş', 'eyebrow'], ['kirpik', 'eyelash'],
+  ['tırnak', 'nail'], ['kemik', 'bone'], ['kan', 'blood'],
+  ['deri', 'skin'], ['beyin', 'brain'],
+  // Food and drink
+  ['ekmek', 'bread'], ['pirinç', 'rice'], ['et', 'meat'], ['tavuk', 'chicken'],
+  ['balık', 'fish'], ['yumurta', 'egg'], ['süt', 'milk'],
+  ['peynir', 'cheese'], ['meyve', 'fruit'], ['elma', 'apple'],
+  ['muz', 'banana'], ['portakal', 'orange'], ['sebze', 'vegetable'],
+  ['salata', 'salad'], ['çorba', 'soup'], ['şeker', 'sugar'],
+  ['tuz', 'salt'], ['kahve', 'coffee'], ['çay', 'tea'],
+  ['meyve suyu', 'juice'], ['bira', 'beer'], ['şarap', 'wine'],
+  ['kahvaltı', 'breakfast'], ['öğle yemeği', 'lunch'],
+  ['akşam yemeği', 'dinner'], ['açlık', 'hunger'], ['susuzluk', 'thirst'],
+  ['lezzetli', 'delicious'], ['domates', 'tomato'], ['patates', 'potato'],
+  ['soğan', 'onion'], ['sarımsak', 'garlic'], ['biber', 'pepper'],
+  ['salatalık', 'cucumber'], ['havuç', 'carrot'], ['limon', 'lemon'],
+  ['üzüm', 'grape'], ['çilek', 'strawberry'], ['karpuz', 'watermelon'],
+  ['şeftali', 'peach'], ['armut', 'pear'], ['kiraz', 'cherry'],
+  ['zeytin', 'olive'], ['yağ', 'oil / butter'], ['bal', 'honey'],
+  ['reçel', 'jam'], ['yoğurt', 'yogurt'], ['dondurma', 'ice cream'],
+  ['pasta', 'cake'], ['çikolata', 'chocolate'], ['fındık', 'hazelnut'],
+  ['ceviz', 'walnut'], ['badem', 'almond'], ['un', 'flour'],
+  ['baharat', 'spice'],
+  // Home and objects
+  ['kapı', 'door'], ['pencere', 'window'], ['masa', 'table'],
+  ['sandalye', 'chair'], ['yatak', 'bed'], ['mutfak', 'kitchen'],
+  ['banyo', 'bathroom'], ['oda', 'room'], ['anahtar', 'key'],
+  ['ışık', 'light'], ['telefon', 'phone'], ['bilgisayar', 'computer'],
+  ['kağıt', 'paper'], ['para', 'money'],
+  ['giyim', 'clothing'], ['ayakkabı', 'shoe'], ['gömlek', 'shirt'],
+  ['pantolon', 'pants'], ['elbise', 'dress'], ['duvar', 'wall'],
+  ['çatı', 'roof'], ['merdiven', 'stairs'], ['bahçe', 'garden'],
+  ['balkon', 'balcony'], ['salon', 'living room'], ['yatak odası', 'bedroom'],
+  ['buzdolabı', 'refrigerator'], ['fırın', 'oven'],
+  ['lavabo', 'sink'], ['ayna', 'mirror'], ['havlu', 'towel'],
+  ['sabun', 'soap'], ['şampuan', 'shampoo'], ['diş fırçası', 'toothbrush'],
+  ['yastık', 'pillow'], ['battaniye', 'blanket'], ['halı', 'carpet'],
+  ['perde', 'curtain'], ['lamba', 'lamp'], ['televizyon', 'television'],
+  ['koltuk', 'armchair / seat'], ['dolap', 'cabinet / wardrobe'],
+  ['çekmece', 'drawer'], ['kutu', 'box'], ['çanta', 'bag'],
+  ['cüzdan', 'wallet'], ['gözlük', 'glasses'], ['şemsiye', 'umbrella'],
+  ['kalem', 'pen / pencil'], ['defter', 'notebook'], ['silgi', 'eraser'],
+  ['cetvel', 'ruler'], ['makas', 'scissors'], ['bıçak', 'knife'],
+  ['çatal', 'fork'], ['kaşık', 'spoon'], ['tabak', 'plate'],
+  ['bardak', 'glass / cup'], ['şişe', 'bottle'],
+  // Nature and weather
+  ['güneş', 'sun'], ['yıldız', 'star'], ['gökyüzü', 'sky'],
+  ['bulut', 'cloud'], ['yağmur', 'rain'], ['kar', 'snow'],
+  ['rüzgar', 'wind'], ['deniz', 'sea'], ['nehir', 'river'],
+  ['dağ', 'mountain'], ['ağaç', 'tree'], ['çiçek', 'flower'],
+  ['toprak', 'earth / soil'], ['ateş', 'fire'], ['hava', 'air / weather'],
+  ['sıcak', 'hot'], ['soğuk', 'cold'], ['yaz', 'summer'], ['kış', 'winter'],
+  ['ilkbahar', 'spring'], ['sonbahar', 'autumn'], ['orman', 'forest'],
+  ['göl', 'lake'], ['ada', 'island'], ['plaj', 'beach'], ['taş', 'stone'],
+  ['kum', 'sand'], ['dalga', 'wave'], ['fırtına', 'storm'],
+  ['şimşek', 'lightning'], ['gök gürültüsü', 'thunder'], ['sis', 'fog'],
+  ['buz', 'ice'], ['çimen', 'grass'], ['yaprak', 'leaf'], ['dal', 'branch'],
+  ['kök', 'root'], ['tohum', 'seed'], ['vadi', 'valley'], ['tepe', 'hill'],
+  ['mağara', 'cave'], ['çöl', 'desert'],
+  // Animals
+  ['at', 'horse'], ['inek', 'cow'], ['domuz', 'pig'], ['koyun', 'sheep'],
+  ['kuş', 'bird'], ['aslan', 'lion'], ['kaplan', 'tiger'],
+  ['fil', 'elephant'], ['maymun', 'monkey'], ['ayı', 'bear'],
+  ['kurt', 'wolf'], ['tilki', 'fox'], ['tavşan', 'rabbit'],
+  ['fare', 'mouse'], ['yılan', 'snake'], ['kelebek', 'butterfly'],
+  ['arı', 'bee'], ['karınca', 'ant'], ['örümcek', 'spider'],
+  ['kurbağa', 'frog'], ['kaplumbağa', 'turtle'], ['ördek', 'duck'],
+  ['kaz', 'goose'], ['keçi', 'goat'], ['eşek', 'donkey'],
+  ['deve', 'camel'], ['zürafa', 'giraffe'], ['penguen', 'penguin'],
+  ['köpekbalığı', 'shark'], ['balina', 'whale'], ['yunus', 'dolphin'],
+  ['sinek', 'fly'],
+  // Colors
+  ['kırmızı', 'red'], ['mavi', 'blue'], ['yeşil', 'green'],
+  ['sarı', 'yellow'], ['siyah', 'black'], ['beyaz', 'white'],
+  ['gri', 'gray'], ['kahverengi', 'brown'], ['pembe', 'pink'],
+  ['mor', 'purple'], ['turuncu', 'orange (color)'], ['altın', 'gold'],
+  ['gümüş', 'silver'], ['lacivert', 'navy blue'], ['bej', 'beige'],
+  ['bordo', 'burgundy'],
+  // Places
+  ['şehir', 'city'], ['kasaba', 'town'], ['köy', 'village'],
+  ['sokak', 'street'], ['okul', 'school'], ['hastane', 'hospital'],
+  ['mağaza', 'store'], ['çarşı', 'market'], ['restoran', 'restaurant'],
+  ['otel', 'hotel'], ['havaalanı', 'airport'], ['istasyon', 'station'],
+  ['park', 'park'], ['cami', 'mosque'], ['kilise', 'church'],
+  ['banka', 'bank'], ['ofis', 'office'], ['kütüphane', 'library'],
+  ['müze', 'museum'], ['sinema', 'cinema'], ['eczane', 'pharmacy'],
+  ['ülke', 'country'], ['dünya', 'world'], ['yer', 'place'],
+  ['üniversite', 'university'], ['fabrika', 'factory'], ['çiftlik', 'farm'],
+  ['saray', 'palace'], ['kale', 'castle'], ['liman', 'port / harbor'],
+  ['köprü', 'bridge'], ['cadde', 'avenue'], ['meydan', 'square'],
+  ['bina', 'building'], ['apartman', 'apartment'], ['dükkan', 'shop'],
+  ['kasap', 'butcher'], ['manav', 'greengrocer'],
+  ['kuaför', 'hairdresser'], ['postane', 'post office'],
+  ['karakol', 'police station'],
+  // Transport and travel
+  ['araba', 'car'], ['otobüs', 'bus'], ['tren', 'train'],
+  ['uçak', 'airplane'], ['bisiklet', 'bicycle'], ['gemi', 'ship'],
+  ['tekne', 'boat'], ['motosiklet', 'motorcycle'], ['taksi', 'taxi'],
+  ['seyahat', 'travel / trip'], ['bilet', 'ticket'], ['harita', 'map'],
+  ['yol', 'road / way'], ['benzin', 'gasoline'], ['trafik', 'traffic'],
+  ['sürücü', 'driver'], ['yolcu', 'passenger'], ['bagaj', 'luggage'],
+  ['pasaport', 'passport'], ['vize', 'visa'],
+  ['rezervasyon', 'reservation'], ['turist', 'tourist'], ['rehber', 'guide'],
+  ['kamera', 'camera'], ['fotoğraf', 'photo'],
+  // Common verbs
+  ['olmak', 'to be / become'], ['yapmak', 'to do / make'],
+  ['demek', 'to say'], ['gitmek', 'to go'], ['görmek', 'to see'],
+  ['bilmek', 'to know'], ['istemek', 'to want'], ['gelmek', 'to come'],
+  ['almak', 'to take / buy'], ['vermek', 'to give'], ['bakmak', 'to look'],
+  ['konuşmak', 'to speak'], ['söylemek', 'to tell / say'],
+  ['düşünmek', 'to think'], ['çalışmak', 'to work'],
+  ['yemek yemek', 'to eat'], ['içmek', 'to drink'], ['uyumak', 'to sleep'],
+  ['okumak', 'to read'], ['yazmak', 'to write'], ['dinlemek', 'to listen'],
+  ['öğrenmek', 'to learn'], ['öğretmek', 'to teach'],
+  ['anlamak', 'to understand'], ['sormak', 'to ask'],
+  ['cevap vermek', 'to answer'], ['başlamak', 'to start'],
+  ['bitirmek', 'to finish'], ['beklemek', 'to wait'],
+  ['aramak', 'to search / call'], ['bulmak', 'to find'],
+  ['kaybetmek', 'to lose'], ['kazanmak', 'to win / earn'],
+  ['açmak', 'to open'], ['kapatmak', 'to close'], ['koşmak', 'to run'],
+  ['yürümek', 'to walk'], ['yüzmek', 'to swim'], ['şarkı söylemek', 'to sing'],
+  ['dans etmek', 'to dance'], ['pişirmek', 'to cook'],
+  ['temizlemek', 'to clean'], ['satın almak', 'to buy'],
+  ['satmak', 'to sell'], ['ödemek', 'to pay'], ['yardım etmek', 'to help'],
+  ['sevmek', 'to love / like'], ['nefret etmek', 'to hate'],
+  ['tercih etmek', 'to prefer'], ['denemek', 'to try'],
+  ['kullanmak', 'to use'], ['getirmek', 'to bring'],
+  ['götürmek', 'to take away'], ['koymak', 'to put'],
+  ['bırakmak', 'to leave / let'], ['kalmak', 'to stay'],
+  ['çıkmak', 'to go out'], ['girmek', 'to enter'], ['dönmek', 'to return'],
+  ['oturmak', 'to sit / live'], ['kalkmak', 'to get up'],
+  ['yatmak', 'to lie down'], ['uyanmak', 'to wake up'],
+  ['gülmek', 'to laugh'], ['ağlamak', 'to cry'],
+  ['gülümsemek', 'to smile'], ['bağırmak', 'to shout'],
+  ['fısıldamak', 'to whisper'], ['duymak', 'to hear'],
+  ['hissetmek', 'to feel'], ['dokunmak', 'to touch'],
+  ['koklamak', 'to smell'], ['tatmak', 'to taste'],
+  ['seçmek', 'to choose'], ['değiştirmek', 'to change'],
+  ['hazırlamak', 'to prepare'], ['göndermek', 'to send'],
+  ['kabul etmek', 'to accept'],
+  ['reddetmek', 'to refuse'], ['izin vermek', 'to allow'],
+  ['yasaklamak', 'to forbid'], ['unutmak', 'to forget'],
+  ['hatırlamak', 'to remember'], ['inanmak', 'to believe'],
+  ['şüphe etmek', 'to doubt'], ['umut etmek', 'to hope'],
+  ['korkmak', 'to fear'], ['sevinmek', 'to be glad'],
+  ['üzülmek', 'to be sad'], ['kızmak', 'to be angry'],
+  ['şaşırmak', 'to be surprised'], ['yorulmak', 'to get tired'],
+  ['dinlenmek', 'to rest'], ['oynamak', 'to play'],
+  ['savaşmak', 'to fight'], ['barışmak', 'to make peace'],
+  ['evlenmek', 'to marry'], ['doğmak', 'to be born'],
+  ['ölmek', 'to die'], ['yaşamak', 'to live'], ['büyümek', 'to grow'],
+  ['küçülmek', 'to shrink'], ['artmak', 'to increase'],
+  ['azalmak', 'to decrease'], ['yükselmek', 'to rise'],
+  ['düşmek', 'to fall'], ['kaldırmak', 'to lift'],
+  ['itmek', 'to push'], ['çekmek', 'to pull'], ['taşımak', 'to carry'],
+  ['atmak', 'to throw'], ['tutmak', 'to hold / catch'],
+  ['kesmek', 'to cut'], ['kırmak', 'to break'], ['tamir etmek', 'to repair'],
+  ['inşa etmek', 'to build'], ['yıkmak', 'to destroy'],
+  ['çizmek', 'to draw'], ['boyamak', 'to paint'],
+  ['yıkamak', 'to wash'], ['kurutmak', 'to dry'],
+  ['giyinmek', 'to get dressed'], ['soyunmak', 'to undress'],
+  ['takmak', 'to wear / attach'], ['çıkarmak', 'to take off / remove'],
+  ['sürmek', 'to drive'], ['binmek', 'to ride / board'],
+  ['inmek', 'to get off / descend'], ['uçmak', 'to fly'],
+  ['seyahat etmek', 'to travel'], ['ziyaret etmek', 'to visit'],
+  ['davet etmek', 'to invite'], ['teşekkür etmek', 'to thank'],
+  ['özür dilemek', 'to apologize'], ['selam vermek', 'to greet'],
+  ['vedalaşmak', 'to say goodbye'], ['tanışmak', 'to meet (first time)'],
+  ['buluşmak', 'to meet up'], ['ayrılmak', 'to separate / leave'],
+  ['birleşmek', 'to unite'], ['paylaşmak', 'to share'],
+  ['saklamak', 'to hide / keep'], ['göstermek', 'to show'],
+  ['anlatmak', 'to explain / tell'], ['tanımlamak', 'to define'],
+  ['karşılaştırmak', 'to compare'], ['ölçmek', 'to measure'],
+  ['saymak', 'to count'], ['hesaplamak', 'to calculate'],
+  ['planlamak', 'to plan'], ['karar vermek', 'to decide'],
+  ['söz vermek', 'to promise'], ['yalan söylemek', 'to lie'],
+  ['doğru söylemek', 'to tell the truth'],
+  // Adjectives
+  ['iyi', 'good'], ['kötü', 'bad'], ['büyük', 'big'], ['küçük', 'small'],
+  ['yeni', 'new'], ['eski', 'old'], ['genç', 'young'], ['yaşlı', 'elderly'],
+  ['mutlu', 'happy'], ['üzgün', 'sad'], ['hızlı', 'fast'],
+  ['yavaş', 'slow'], ['kolay', 'easy'], ['zor', 'difficult'],
+  ['önemli', 'important'], ['farklı', 'different'], ['aynı', 'same'],
+  ['diğer', 'other'], ['son', 'last'], ['uzun', 'long'], ['kısa', 'short'],
+  ['yüksek', 'high'], ['alçak', 'low'], ['güçlü', 'strong'],
+  ['zayıf', 'weak'], ['zengin', 'rich'], ['fakir', 'poor'],
+  ['temiz', 'clean'], ['kirli', 'dirty'], ['dolu', 'full'],
+  ['boş', 'empty'], ['açık', 'open'], ['kapalı', 'closed'],
+  ['ılık', 'warm'], ['serin', 'cool'],
+  ['yorgun', 'tired'], ['hasta', 'sick'], ['sağlıklı', 'healthy'],
+  ['meşgul', 'busy'], ['özgür', 'free'], ['hazır', 'ready'],
+  ['emin', 'sure'], ['mümkün', 'possible'], ['gerekli', 'necessary'],
+  ['doğru', 'true / correct'], ['yanlış', 'false / wrong'],
+  ['güzel', 'beautiful'], ['çirkin', 'ugly'], ['ilginç', 'interesting'],
+  ['sıkıcı', 'boring'], ['eğlenceli', 'fun'], ['ciddi', 'serious'],
+  ['nazik', 'kind / polite'], ['sakin', 'calm'], ['tehlikeli', 'dangerous'],
+  ['güvenli', 'safe'], ['ucuz', 'cheap'], ['pahalı', 'expensive'],
+  ['ağır', 'heavy'], ['hafif', 'light (weight)'], ['sert', 'hard'],
+  ['yumuşak', 'soft'], ['keskin', 'sharp'], ['kuru', 'dry'],
+  ['ıslak', 'wet'], ['parlak', 'bright'], ['karanlık', 'dark'],
+  ['aydınlık', 'bright / light'], ['sessiz', 'quiet'],
+  ['gürültülü', 'noisy'], ['kalabalık', 'crowded'], ['tenha', 'deserted'],
+  ['geniş', 'wide'], ['dar', 'narrow'], ['derin', 'deep'],
+  ['sığ', 'shallow'], ['kalın', 'thick'], ['ince', 'thin'],
+  ['yuvarlak', 'round'], ['kare', 'square'], ['düz', 'flat / straight'],
+  ['eğri', 'crooked'], ['tatlı', 'sweet'], ['acı', 'bitter / spicy'],
+  ['ekşi', 'sour'], ['tuzlu', 'salty'], ['taze', 'fresh'],
+  ['bayat', 'stale'], ['çiğ', 'raw'], ['pişmiş', 'cooked'],
+  ['aç', 'hungry'], ['tok', 'full (stomach)'], ['susuz', 'thirsty'],
+  ['akıllı', 'smart'], ['aptal', 'stupid'], ['cesur', 'brave'],
+  ['korkak', 'cowardly'], ['dürüst', 'honest'], ['yalancı', 'liar'],
+  ['cömert', 'generous'], ['cimri', 'stingy'], ['sabırlı', 'patient'],
+  ['sabırsız', 'impatient'], ['çalışkan', 'hardworking'],
+  ['tembel', 'lazy'], ['dikkatli', 'careful'], ['dikkatsiz', 'careless'],
+  ['ünlü', 'famous'], ['sıradan', 'ordinary'], ['özel', 'special'],
+  ['genel', 'general'], ['yerel', 'local'], ['uluslararası', 'international'],
+  ['modern', 'modern'], ['geleneksel', 'traditional'],
+  ['doğal', 'natural'], ['yapay', 'artificial'], ['gerçek', 'real'],
+  ['sahte', 'fake'], ['tam', 'complete / exact'], ['eksik', 'missing'],
+  ['fazla', 'extra / too much'], ['yeterli', 'enough'],
+  ['yetersiz', 'insufficient'], ['uygun', 'suitable'],
+  ['rahat', 'comfortable'], ['rahatsız', 'uncomfortable'],
+  // Common everyday words
+  ['evet', 'yes'], ['hayır', 'no'], ['ve', 'and'], ['veya', 'or'],
+  ['ama', 'but'], ['çünkü', 'because'], ['ne zaman', 'when'],
+  ['nerede', 'where'], ['nasıl', 'how'], ['ne', 'what'], ['kim', 'who'],
+  ['kaç', 'how many'], ['ne kadar', 'how much'], ['çok', 'very / much'],
+  ['az', 'little / few'], ['daha', 'more'], ['daha az', 'less'],
+  ['ayrıca', 'also'], ['zaten', 'already'], ['hala', 'still'],
+  ['burada', 'here'], ['orada', 'there'], ['yakın', 'near'],
+  ['uzak', 'far'], ['yukarı', 'up'], ['aşağı', 'down'],
+  ['içinde', 'inside'], ['dışında', 'outside'], ['arasında', 'between'],
+  ['hakkında', 'about'], ['olmadan', 'without'], ['ile', 'with'],
+  ['için', 'for'], ['tarafından', 'by'], ['dan', 'from'], ['de', 'in / at'],
+  ['bu', 'this'], ['şu', 'that'], ['o', 'he / she / that'],
+  ['hepsi', 'all'], ['hiçbir şey', 'nothing'], ['bir şey', 'something'],
+  ['birisi', 'someone'], ['hiç kimse', 'nobody'], ['her', 'each / every'],
+  ['ben', 'I'], ['sen', 'you'], ['biz', 'we'], ['siz', 'you (formal/plural)'],
+  ['onlar', 'they'], ['benim', 'my'], ['senin', 'your'],
+  ['onun', 'his / her'], ['bizim', 'our'], ['sizin', 'your (formal)'],
+  ['onların', 'their'], ['kendim', 'myself'], ['birlikte', 'together'],
+  ['yalnız', 'alone'], ['belki', 'maybe'], ['kesinlikle', 'definitely'],
+  ['muhtemelen', 'probably'], ['genellikle', 'usually'],
+  ['bazen', 'sometimes'], ['sık sık', 'often'], ['nadiren', 'rarely'],
+  ['hemen', 'immediately'], ['yakında', 'soon'], ['şimdilik', 'for now'],
+  ['öncelikle', 'first of all'], ['sonunda', 'finally'],
+  ['örneğin', 'for example'], ['yani', 'that is / I mean'],
+  ['aslında', 'actually'], ['özellikle', 'especially'],
+  ['buna rağmen', 'despite this'],
+  ['bu yüzden', 'therefore'], ['eğer', 'if'], ['rağmen', 'despite'],
+  ['göre', 'according to'], ['karşı', 'against / opposite'],
+  ['önünde', 'in front of'], ['arkasında', 'behind'],
+  ['yanında', 'beside'], ['üstünde', 'on top of'], ['altında', 'under'],
+  // Work, school and life
+  ['iş', 'work / job'], ['sınıf', 'class'], ['sınav', 'exam'],
+  ['soru', 'question'], ['cevap', 'answer'], ['sorun', 'problem'],
+  ['fikir', 'idea'], ['hikaye', 'story'], ['örnek', 'example'],
+  ['grup', 'group'], ['takım', 'team'], ['hükümet', 'government'],
+  ['şirket', 'company'], ['fiyat', 'price'], ['ürün', 'product'],
+  ['hizmet', 'service'], ['sağlık', 'health'], ['ilaç', 'medicine'],
+  ['hastalık', 'illness'], ['egzersiz', 'exercise'], ['spor', 'sport'],
+  ['futbol', 'soccer'], ['müzik', 'music'], ['şarkı', 'song'],
+  ['film', 'movie'], ['mektup', 'letter'], ['mesaj', 'message'],
+  ['haber', 'news'], ['yalan', 'lie'],
+  ['aşk', 'love'], ['hayat', 'life'], ['ölüm', 'death'],
+  ['zaman', 'time'], ['an', 'moment'], ['parça', 'part'],
+  ['taraf', 'side'], ['nokta', 'point'], ['şekil', 'shape / form'],
+  ['durum', 'situation'], ['tür', 'type'], ['seviye', 'level'],
+  ['sistem', 'system'], ['program', 'program'], ['bilgi', 'information'],
+  ['gelişim', 'development'], ['eğitim', 'education'],
+  ['toplum', 'society'], ['etkinlik', 'activity'],
+  ['topluluk', 'community'], ['deneyim', 'experience'],
+  ['süreç', 'process'], ['sonuç', 'result'], ['değişim', 'change'],
+  ['ilişki', 'relationship'], ['alan', 'area'], ['merkez', 'center'],
+  ['eylem', 'action'], ['karar', 'decision'], ['anlaşma', 'agreement'],
+  ['dikkat', 'attention'], ['çalışma', 'study / work'],
+  ['kelime', 'word'], ['cümle', 'sentence'],
+  ['sözlük', 'dictionary'], ['ders', 'lesson'], ['ödev', 'homework'],
+  ['kitaplık', 'bookshelf'], 
+  ['laboratuvar', 'laboratory'], ['araştırma', 'research'],
+  ['bilim', 'science'], ['tarih', 'history / date'],
+  ['coğrafya', 'geography'], ['matematik', 'mathematics'],
+  ['fizik', 'physics'], ['kimya', 'chemistry'], ['biyoloji', 'biology'],
+  ['edebiyat', 'literature'], ['sanat', 'art'], ['resim', 'picture'],
+  ['heykel', 'statue'], ['tiyatro', 'theater'], ['konser', 'concert'],
+  ['festival', 'festival'], ['tatil', 'holiday / vacation'],
+  ['hafta sonu', 'weekend'], ['doğum günü', 'birthday'],
+  ['düğün', 'wedding'], ['cenaze', 'funeral'], ['toplantı', 'meeting'],
+  ['konferans', 'conference'], ['sunum', 'presentation'],
+  ['rapor', 'report'], ['proje', 'project'], ['görev', 'task / duty'],
+  ['sorumluluk', 'responsibility'], ['hak', 'right'],
+  ['özgürlük', 'freedom'], ['adalet', 'justice'], ['barış', 'peace'],
+  ['savaş', 'war'], ['ordu', 'army'], ['asker', 'soldier'],
+  ['silah', 'weapon'], ['güvenlik', 'security'], ['tehlike', 'danger'],
+  ['kaza', 'accident'], ['yangın', 'fire (incident)'],
+  ['deprem', 'earthquake'], ['sel', 'flood'], ['yardım', 'help'],
+  ['destek', 'support'], ['güç', 'power / strength'],
+  ['enerji', 'energy'], ['elektrik', 'electricity'],
+  ['su', 'water'], ['çevre', 'environment'],
+  ['doğa', 'nature'], ['iklim', 'climate'], ['mevsim', 'season'],
+  // Emotions
+  ['sevgi', 'affection / love'], ['nefret', 'hatred'], ['öfke', 'anger'],
+  ['korku', 'fear'], ['mutluluk', 'happiness'], ['üzüntü', 'sadness'],
+  ['şaşkınlık', 'surprise'], ['heyecan', 'excitement'],
+  ['sıkıntı', 'boredom / trouble'], ['rahatlık', 'comfort'],
+  ['gurur', 'pride'], ['utanç', 'shame'], ['suçluluk', 'guilt'],
+  ['kıskançlık', 'jealousy'], ['merak', 'curiosity'],
+  ['ilgi', 'interest'], ['istek', 'desire'], ['umut', 'hope'],
+  ['hayal', 'dream / imagination'], ['rüya', 'dream (sleep)'],
+  ['anı', 'memory'], ['duygu', 'feeling'], ['ruh', 'soul / mood'],
+  ['gülümseme', 'smile'], ['kahkaha', 'laughter'], ['gözyaşı', 'tear'],
+  ['zevk', 'pleasure'], ['keyif', 'enjoyment'],
+  ['huzur', 'peace / tranquility'],
+  // Clothing
+  ['tişört', 't-shirt'], ['kazak', 'sweater'], ['ceket', 'jacket'],
+  ['mont', 'coat'], ['şapka', 'hat'], ['eldiven', 'gloves'],
+  ['atkı', 'scarf'], ['çorap', 'socks'], ['iç çamaşırı', 'underwear'],
+  ['pijama', 'pajamas'], ['takım elbise', 'suit'], ['kravat', 'tie'],
+  ['kemer', 'belt'], ['düğme', 'button'], ['cep', 'pocket'],
+  ['yaka', 'collar'], ['etek', 'skirt'],
+  ['şort', 'shorts'], ['mayo', 'swimsuit'], ['bot', 'boots'],
+  ['terlik', 'slippers'], ['sandalet', 'sandals'],
+  ['spor ayakkabı', 'sneakers'], ['yüzük', 'ring'], ['kolye', 'necklace'],
+  ['küpe', 'earring'], ['bilezik', 'bracelet'],
+  // Health
+  ['ağrı', 'pain / ache'], ['baş ağrısı', 'headache'],
+  ['öksürük', 'cough'], ['nezle', 'cold (illness)'],
+  ['grip', 'flu'], ['yara', 'wound'], ['kanama', 'bleeding'],
+  ['ameliyat', 'surgery'], ['tedavi', 'treatment'],
+  ['reçete', 'prescription'], ['vitamin', 'vitamin'],
+  ['diyet', 'diet'], ['kilo', 'weight'], ['boy', 'height'],
+  ['nabız', 'pulse'], ['tansiyon', 'blood pressure'],
+  ['kalp atışı', 'heartbeat'], ['nefes', 'breath'],
+  ['alerji', 'allergy'], ['aşı', 'vaccine'], ['röntgen', 'x-ray'],
+  ['kan testi', 'blood test'], ['acil', 'emergency'],
+  ['ambulans', 'ambulance'], ['hemşire', 'nurse'],
+  ['dişçi', 'dentist'], ['psikolog', 'psychologist'],
+  ['terapi', 'therapy'], ['dinlenme', 'rest'],
+  // Technology
+  ['internet', 'internet'], ['web sitesi', 'website'],
+  ['uygulama', 'application / app'], ['yazılım', 'software'],
+  ['donanım', 'hardware'], ['ekran', 'screen'], ['klavye', 'keyboard'],
+  ['yazıcı', 'printer'],
+  ['şarj cihazı', 'charger'], ['pil', 'battery'], ['kablo', 'cable'],
+  ['ağ', 'network'], ['şifre', 'password'], ['hesap', 'account'],
+  ['e-posta', 'email'], ['dosya', 'file'], ['klasör', 'folder'],
+  ['indirmek', 'to download'], ['yüklemek', 'to upload / install'],
+  ['güncelleme', 'update'], ['ayarlar', 'settings'],
+  ['bildirim', 'notification'], ['mesajlaşma', 'messaging'],
+  ['sosyal medya', 'social media'], ['video', 'video'],
+  ['ses', 'voice / sound'], ['görüntü', 'image'],
+  ['yapay zeka', 'artificial intelligence'], ['robot', 'robot'],
+  // Sports and hobbies
+  ['koşu', 'running'], ['yüzme', 'swimming'], ['bisiklet sürme', 'cycling'],
+  ['tenis', 'tennis'], ['basketbol', 'basketball'],
+  ['voleybol', 'volleyball'], ['golf', 'golf'], ['boks', 'boxing'],
+  ['güreş', 'wrestling'], ['kayak', 'skiing'], ['sörf', 'surfing'],
+  ['dağcılık', 'mountaineering'], ['kamp', 'camping'],
+  ['balık tutma', 'fishing'], ['avcılık', 'hunting'],
+  ['bahçıvanlık', 'gardening'], ['yemek pişirme', 'cooking'],
+  ['okuma', 'reading'], ['yazma', 'writing'], ['çizim', 'drawing'],
+  ['fotoğrafçılık', 'photography'], ['müzik dinleme', 'listening to music'],
+  ['dans', 'dance'], ['satranç', 'chess'], ['bulmaca', 'puzzle'],
+  ['oyun', 'game'], ['yarışma', 'competition'], ['şampiyon', 'champion'],
+  ['madalya', 'medal'], ['kupa', 'trophy / cup'], ['stadyum', 'stadium'],
+  ['antrenman', 'training'], ['maç', 'match'],
+  // Directions and positions
+  ['kuzey', 'north'], ['güney', 'south'], ['doğu', 'east'],
+  ['batı', 'west'], ['sol', 'left'], ['sağ', 'right'],
+  ['köşe', 'corner'], 
+  ['ön', 'front'], ['arka', 'back'], ['iç', 'inside'], ['dış', 'outside'],
+  ['üst', 'top'], ['alt', 'bottom'], ['orta', 'middle'],
+  ['kenar', 'edge'], ['çevresinde', 'around'],
+  ['boyunca', 'along'], ['üzerinden', 'over'], ['altından', 'under'],
+  ['arasından', 'through'], 
+];
+
 final Map<String, List<WordCard>> languageData = {
   'spanish': [
     ...spanishCurated,
     ...spanishDailyWords
+        .map((p) => WordCard('Daily Words', p[0], p[1], '')),
+  ],
+  'turkish': [
+    ...turkishCurated,
+    ...turkishDailyWords
         .map((p) => WordCard('Daily Words', p[0], p[1], '')),
   ],
   'french': const [
@@ -578,10 +1036,14 @@ class _HomePageState extends State<HomePage> {
   Set<String> learned = {};
   int bestScoreSpanish = 0;
   int bestScoreFrench = 0;
+  int bestScoreTurkish = 0;
 
-  int get bestScore =>
-      currentLang == 'spanish' ? bestScoreSpanish : bestScoreFrench;
-  int get quizQuestionCount => currentLang == 'spanish' ? 20 : 10;
+  int get bestScore => currentLang == 'spanish'
+      ? bestScoreSpanish
+      : currentLang == 'turkish'
+          ? bestScoreTurkish
+          : bestScoreFrench;
+  int get quizQuestionCount => currentLang == 'french' ? 10 : 20;
 
   // Quiz state
   bool quizStarted = false;
@@ -604,6 +1066,7 @@ class _HomePageState extends State<HomePage> {
       learned = (prefs.getStringList('learnedWords') ?? []).toSet();
       bestScoreSpanish = prefs.getInt('quizBestScoreSpanish') ?? 0;
       bestScoreFrench = prefs.getInt('quizBestScoreFrench') ?? 0;
+      bestScoreTurkish = prefs.getInt('quizBestScoreTurkish') ?? 0;
     });
   }
 
@@ -612,6 +1075,7 @@ class _HomePageState extends State<HomePage> {
     await prefs.setStringList('learnedWords', learned.toList());
     await prefs.setInt('quizBestScoreSpanish', bestScoreSpanish);
     await prefs.setInt('quizBestScoreFrench', bestScoreFrench);
+    await prefs.setInt('quizBestScoreTurkish', bestScoreTurkish);
   }
 
   Future<void> logout() async {
@@ -636,6 +1100,10 @@ class _HomePageState extends State<HomePage> {
       final pair = spanishDailyWords[dayOfYear % spanishDailyWords.length];
       return WordCard('Daily Words', pair[0], pair[1], '');
     }
+    if (currentLang == 'turkish') {
+      final pair = turkishDailyWords[dayOfYear % turkishDailyWords.length];
+      return WordCard('Daily Words', pair[0], pair[1], '');
+    }
     final cards = languageData['french']!;
     return cards[dayOfYear % cards.length];
   }
@@ -654,7 +1122,11 @@ class _HomePageState extends State<HomePage> {
   }
 
   Future<void> speak(String text) async {
-    await tts.setLanguage(currentLang == 'spanish' ? 'es-ES' : 'fr-FR');
+    await tts.setLanguage(currentLang == 'spanish'
+        ? 'es-ES'
+        : currentLang == 'turkish'
+            ? 'tr-TR'
+            : 'fr-FR');
     await tts.speak(text.replaceAll('...', ''));
   }
 
@@ -685,13 +1157,17 @@ class _HomePageState extends State<HomePage> {
   }
 
   void startQuiz() {
-    // Spanish quiz: 20 questions, all from the 513 Daily Words.
+    // Spanish/Turkish quiz: 20 questions, all from the Daily Words bank.
     // French quiz: 10 questions from the French cards.
     final List<WordCard> source = currentLang == 'spanish'
         ? spanishDailyWords
             .map((p) => WordCard('Daily Words', p[0], p[1], ''))
             .toList()
-        : languageData[currentLang]!;
+        : currentLang == 'turkish'
+            ? turkishDailyWords
+                .map((p) => WordCard('Daily Words', p[0], p[1], ''))
+                .toList()
+            : languageData[currentLang]!;
     final pool = [...source]..shuffle();
     final picked = pool.take(quizQuestionCount).toList();
     questions = picked.map((card) {
@@ -734,6 +1210,8 @@ class _HomePageState extends State<HomePage> {
         quizFinished = true;
         if (currentLang == 'spanish') {
           if (quizScore > bestScoreSpanish) bestScoreSpanish = quizScore;
+        } else if (currentLang == 'turkish') {
+          if (quizScore > bestScoreTurkish) bestScoreTurkish = quizScore;
         } else {
           if (quizScore > bestScoreFrench) bestScoreFrench = quizScore;
         }
@@ -788,6 +1266,14 @@ class _HomePageState extends State<HomePage> {
                     onSelected: (_) => setLanguage('french'),
                   ),
                 ),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: ChoiceChip(
+                    label: const Text('Turkish'),
+                    selected: currentLang == 'turkish',
+                    onSelected: (_) => setLanguage('turkish'),
+                  ),
+                ),
               ],
             ),
             const SizedBox(height: 10),
@@ -828,9 +1314,9 @@ class _HomePageState extends State<HomePage> {
         .length;
     final percent = total == 0 ? 0 : (done / total * 100).round();
     final daily = wordOfTheDay;
-    final categories = currentLang == 'spanish'
-        ? ['All', 'Greetings', 'Vocabulary', 'Phrases', 'Grammar', 'Daily Words']
-        : ['All', 'Greetings', 'Vocabulary', 'Phrases', 'Grammar'];
+    final categories = currentLang == 'french'
+        ? ['All', 'Greetings', 'Vocabulary', 'Phrases', 'Grammar']
+        : ['All', 'Greetings', 'Vocabulary', 'Phrases', 'Grammar', 'Daily Words'];
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
