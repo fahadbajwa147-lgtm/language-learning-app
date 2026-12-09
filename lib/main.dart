@@ -1046,6 +1046,14 @@ class _HomePageState extends State<HomePage> {
             ),
             child: const Text('Start Quiz'),
           ),
+          const SizedBox(height: 10),
+          OutlinedButton(
+            onPressed: () => setState(() => mode = 0),
+            style: OutlinedButton.styleFrom(
+              padding: const EdgeInsets.symmetric(vertical: 14),
+            ),
+            child: const Text('Back'),
+          ),
         ],
       );
     }
