@@ -1073,6 +1073,17 @@ class _HomePageState extends State<HomePage> {
             ),
             child: const Text('Play Again'),
           ),
+          const SizedBox(height: 10),
+          OutlinedButton(
+            onPressed: () => setState(() {
+              quizStarted = false;
+              quizFinished = false;
+            }),
+            style: OutlinedButton.styleFrom(
+              padding: const EdgeInsets.symmetric(vertical: 14),
+            ),
+            child: const Text('Back'),
+          ),
         ],
       );
     }
@@ -1133,6 +1144,17 @@ class _HomePageState extends State<HomePage> {
               quizIndex == questions.length - 1 ? 'See Result' : 'Next Question',
             ),
           ),
+        const SizedBox(height: 10),
+        OutlinedButton(
+          onPressed: () => setState(() {
+            quizStarted = false;
+            quizFinished = false;
+          }),
+          style: OutlinedButton.styleFrom(
+            padding: const EdgeInsets.symmetric(vertical: 14),
+          ),
+          child: const Text('Back'),
+        ),
       ],
     );
   }
